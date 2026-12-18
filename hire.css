@@ -1,0 +1,10 @@
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;display:flex;padding:32px 20px;background:#171E27;color:#F1F0EC;font:16px/1.6 Manrope,system-ui,sans-serif}
+main{margin:auto;width:min(520px,100%);display:grid;gap:14px}
+h1{font:500 2.6rem "Bodoni Moda",Georgia,serif}p,span{color:#A6A8AE}
+a{color:#F1F0EC;text-decoration:none}
+.back{justify-self:start;padding:9px 22px;border:1px solid #D5D6D8;border-radius:40px}
+.card{display:block;padding:20px 24px;background:#2D2F3A;border:1px solid #484B55;border-radius:14px;overflow-wrap:anywhere;transition:.25s}
+a.card:hover{border-color:#D5D6D8;transform:translateY(-3px)}.card b,.card span{display:block}
+
+.card b{display:flex;align-items:center;gap:10px}.ic{width:18px;height:18px;flex:none}
